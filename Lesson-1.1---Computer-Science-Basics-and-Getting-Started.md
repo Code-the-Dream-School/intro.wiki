@@ -11,6 +11,8 @@ It's important to understand some general details on how computers work, and the
 
 **Step 3:** Answer the following questions by typing up the question and the answer in your README.md file and then click the green `Commit changes...` button
 
+***
+
 _SHORTCUT: You can copy and paste the below questions, and then type your answers on new lines in between the questions_
 
    Give an example of hardware.
@@ -24,9 +26,14 @@ _SHORTCUT: You can copy and paste the below questions, and then type your answer
    Name three different file types and their file extension abbreviation.
 
    Give a real-life example of a sequence.
+
    Give a real-life example of a selection.
+
    Give a real-life example of a loop.
+
    Think of something you do every day and write an algorithm for it.  It must have a minimum of 4 steps.
+
+***
 
 **Step 4:** Copy and paste the URL to your README.md file in your [Assignment Submission Form]().
 Your URL should look like this:
