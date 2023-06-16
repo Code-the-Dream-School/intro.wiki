@@ -15,23 +15,23 @@ It's important to understand some general details on how computers work, and the
 
 _SHORTCUT: You can copy and paste the below questions, and then type your answers on new lines in between the questions_
 
-   Give an example of hardware.
+   What is an example of hardware?
    
-   Give an example of software.
+   What is an example of software?
 
-   Name an operating system.
+   What is the name of at least **one** of the three most common operating systems for computers?
 
-   Give an example of an application.
+   What is an example of an application?
 
-   Name three different file types and their file extension abbreviation.
+   What are the names of three different file types you will use in web development, and what is their file extension abbreviation?
 
-   Give a real-life example of a sequence.
+   What is a real-life example of a sequence?
 
-   Give a real-life example of a selection.
+   What is a real-life example of a selection?
 
-   Give a real-life example of a loop.
+   What is a real-life example of a loop?
 
-   Think of something you do every day and write an algorithm for it.  It must have a minimum of 4 steps.
+   What is something you do every day? Write an algorithm for it; it must have a minimum of 4 steps.
 
 ***
 
