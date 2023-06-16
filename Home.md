@@ -8,6 +8,7 @@ Each lesson is an individual assignment, but you will work out of the same repos
 
 ## Section 1: Computer Science and JavaScript Basics
 | Week # | Lesson |
+| --- | --- |
 | 1 | Lesson 1.1 - Computer Science Basics and Getting Started |
 | 2 | Lesson 1.2 - JavaScript Basics |
 | 3 | Lesson 1.3 - JavaScript Functions |
@@ -17,11 +18,13 @@ Each lesson is an individual assignment, but you will work out of the same repos
 
 ## Section 2: Programming Basics
 | Week # | Lesson |
+| --- | --- |
 | 7 | Lesson 2.1 - git Version Control and cloud-based git Repositories |
 | 8 | Lesson 2.2 - Understanding Browsers and Programming |
 
 ## Section 3: Web Basics
 | Week # | Lesson |
+| --- | --- |
 | 9 | Lesson 3.1 - HTML Basics |
 | 10 | Lesson 3.2 - JavaScript and the DOM |
 | 11 | Lesson 3.3 - DOM review week |
@@ -31,6 +34,7 @@ Each lesson is an individual assignment, but you will work out of the same repos
 
 ## Section 4: Working with APIs
 | Week # | Lesson |
+| --- | --- |
 | 15 | Lesson 4.1 - Programmer Tools and Debugging |
 | 16 | Lesson 4.2 - AJAX Basics |
 | 17 | Lesson 4.3 - API usage |
