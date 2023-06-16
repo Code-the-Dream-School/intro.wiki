@@ -13,15 +13,15 @@ It's important to understand some general details on how computers work, and the
 
 _SHORTCUT: You can copy and paste the below questions, and then type your answers on new lines in between the questions_
 
-> 1. Give an > example of hardware.
-> 2. Give an example of software.
-> 3. Name an operating system.
-> 4. Give an example of an application.
-> 5. Name three different file types and their file extension abbreviation.
-> 6. Give a real-life example of a sequence.
-> 7. Give a real-life example of a selection.
-> 8. Give a real-life example of a loop.
-> 9. Think of something you do every day and write an algorithm for it.  It must have a minimum of 4 steps.
+   1. Give an > example of hardware.
+   2. Give an example of software.
+   3. Name an operating system.
+   4. Give an example of an application.
+   5. Name three different file types and their file extension abbreviation.
+   6. Give a real-life example of a sequence.
+   7. Give a real-life example of a selection.
+   8. Give a real-life example of a loop.
+   9. Think of something you do every day and write an algorithm for it.  It must have a minimum of 4 steps.
 
 **Step 4:** Copy and paste the URL to your README.md file in your [Assignment Submission Form]().
 Your URL should look like this:
