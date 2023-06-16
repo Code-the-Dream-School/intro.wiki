@@ -4,7 +4,16 @@ It's important to understand some general details on how computers work, and the
 
 # Week 1 Assignment
 
-**Step 1:** Create a new, _public_ repository in your GitHub account titled `ctd-intro` and initialize the repository by checking the `Add a README file` box
+ [ ] **Step 1:** Create a new, _public_ repository in your GitHub account titled `ctd-intro` and initialize the repository by checking the `Add a README file` box
+
+> > [Sign in to GitHub](https://github.com/login).  If you haven't created an account, [do so now](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
+Once you're signed in, click on the user image in the top right corner of the page, then select `Your Repositories`
+
+> > ![](https://github.com/Code-the-Dream-School/intro/blob/main/YourRepos.png)
+
+> > Click on the green `New` button to create a new repository.
+
+> > ![](https://github.com/Code-the-Dream-School/intro/blob/main/NewRepo.png)
 
 
 **Step 2:** Edit the README.md file by clicking the pencil icon
