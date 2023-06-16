@@ -1,12 +1,10 @@
 # Project Overview
-***
 
 This 18 week course will teach you how to build a basic webpage using JavaScript, HTML, and CSS.  
 
 Each lesson is an individual assignment, but you will work out of the same repository for the entire project.  See [General Instructions]() for reminders on how to submit your assignment, and reminders on weekly maintenance actions you'll perform later in the class (ex. pushing, making a pull request, and merging code).  For the beginning several weeks, you will just be working directly in your GitHub repository page on the internet and on local files on your computer.  If you need help at any point, please be sure you're reaching out to classmate(s), mentor(s) and/or your Cohort Leader.
 
 # Course Calendar
-***
 
 ## Section 1: Computer Science and JavaScript Basics
 | Week # | Lesson |
