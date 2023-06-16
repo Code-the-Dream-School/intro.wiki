@@ -9,7 +9,7 @@ It's important to understand some general details on how computers work, and the
 
 **Step 2:** Edit the README.md file by clicking the pencil icon
 
-**Step 3:** Answer the following questions by typing up the question and the answer in your README.md file and then click the green `Commit changes...` button
+**Step 3:** Answer the following questions by typing up the question and the answer in your README.md file and then click the green `Commit changes...` button.  In the box that pops up after, leave all fields and selections as they are and click the green `Commit changes` button again.
 
 ***
 
