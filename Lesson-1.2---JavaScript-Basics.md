@@ -30,7 +30,7 @@
 >
 > - [ ] Task 4: Now _**reassign**_ the variable you made for your initials to be the last letters of your first and last name. Console.log it on the next line.
 >
-> - [ ] Task 5: Make a conditional statement that ...
+> - [ ] Task 5: Make a _**conditional statement**_ that ...
 
 
 
