@@ -21,7 +21,7 @@
 > console.log("The data type of bigNumber is: ", typeof bigNumber)
 > ```
 
-> *** Part 2: Manipulate variables, practice working with data
+> ### Part 2: Manipulate variables, practice working with data
 > - [ ] Task 1: Make a new variable for your full name and concatenate your first and last names
 > Console log it
 > - [ ] Task 2: Make a new variable that uses template literals and holds a sentence about yourself using your full name and home country variables.
