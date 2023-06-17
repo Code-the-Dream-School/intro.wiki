@@ -19,7 +19,7 @@
 let bigNumber = 10n
 console.log("The value of variable bigNumber is: ", bigNumber)
 console.log("The data type of bigNumber is: ", typeof bigNumber)
-```
+> ```
 
 > *** Part 2: Manipulate variables, practice working with data
 > - [ ] Task 1: Make a new variable for your full name and concatenate your first and last names
