@@ -15,23 +15,23 @@
 > 
 > - [ ] Task 4: Using console.log’s, and typeof’s in turn, log the value and data type of each of the seven primitive variables you created.
 > Example: 
-```text
+> ```text
 let bigNumber = 10n
 console.log("The value of variable bigNumber is: ", bigNumber)
 console.log("The data type of bigNumber is: ", typeof bigNumber)
 ```
 
 > *** Part 2: Manipulate variables, practice working with data
-> Make a new variable for your full name and concatenate your first and last names
+> - [ ] Task 1: Make a new variable for your full name and concatenate your first and last names
 > Console log it
-> Make a new variable that uses template literals and holds a sentence about yourself using your full name and home country variables.
+> - [ ] Task 2: Make a new variable that uses template literals and holds a sentence about yourself using your full name and home country variables.
 > Console.log it
-> Make a new variable for your initials and use string methods to create your initials.  
+> - [ ] Task 3: Make a new variable for your initials and use string methods to create your initials.  
 > Console.log it
-> Now reassign the variable you made for your initials to be the last letters of your first and last name
+> - [ ] Task 4: Now reassign the variable you made for your initials to be the last letters of your first and last name
 > Console.log it
-> Make a variable that is true
-> Make a conditional statement that will console log the phrase “This is true.” if your variable is true and will console log the phrase “This is false.” otherwise.
+> - [ ] Task 5: Make a variable that is true
+> - [ ] Task 6: Make a conditional statement that will console log the phrase “This is true.” if your variable is true and will console log the phrase “This is false.” otherwise.
 
 
 
