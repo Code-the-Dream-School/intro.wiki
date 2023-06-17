@@ -7,7 +7,7 @@
 - [ ] **Step 3:** Open the index.js file you just created and complete the following tasks from Part 1 and Part 2:
 
 > ### Part 1: Practice syntax
-> - [ ] Task 1: Declare three variables to represent your First Name, Last Name and Home Country below (NOTE: remember to following naming guidelines you learned in the variable tutorial of the Odin Project lesson materials)
+> - [ ] Task 1: Declare three variables to represent your First Name, Last Name and Home Country (NOTE: remember to following naming guidelines you learned in the variable tutorial of the Odin Project lesson materials)
 > 
 > - [ ] Task 2: Step 2: Assign those variable the appropriate string values
 > 
