@@ -22,14 +22,14 @@
 > ```
 
 > ### Part 2: Manipulate variables, practice working with data
-> - [ ] Task 1: Make a new variable for your full name and concatenate your first and last names
-> Console log it
+> - [ ] Task 1: Make a new variable for your full name and concatenate your first and last names.
+> Console log it on the next line.
 > - [ ] Task 2: Make a new variable that uses template literals and holds a sentence about yourself using your full name and home country variables.
-> Console.log it
+> Console.log it on the next line.
 > - [ ] Task 3: Make a new variable for your initials and use string methods to create your initials.  
-> Console.log it
+> Console.log it on the next line.
 > - [ ] Task 4: Now reassign the variable you made for your initials to be the last letters of your first and last name
-> Console.log it
+> Console.log it on the next line.
 > - [ ] Task 5: Make a variable that is true
 > - [ ] Task 6: Make a conditional statement that will console log the phrase “This is true.” if your variable is true and will console log the phrase “This is false.” otherwise.
 
