@@ -4,21 +4,22 @@ It's important to understand some general details on how computers work, and the
 
 # Week 1 Assignment
 
-- [ ] **Step 1:** Create a new, _public_ repository in your GitHub account titled `ctd-intro` and initialize the repository by checking the `Add a README file` box
-
-> [Sign in to GitHub](https://github.com/login).  If you haven't created an account, [do so now](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
+- [ ] **Step 1:** [Sign in to GitHub](https://github.com/login).  If you haven't created an account, [do so now](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
 Once you're signed in, click on the user image in the top right corner of the page, then select `Your Repositories`
 ![](https://github.com/Code-the-Dream-School/intro/blob/main/YourRepos.png)
 
-> Click on the green `New` button to create a new repository.
+- [ ] **Step 2:** Click on the green `New` button to create a new repository.
 ![](https://github.com/Code-the-Dream-School/intro/blob/main/NewRepo.png)
 
+- [ ] **Step 3:** You'll be taken to a page to name and create your repository.  Use `ctd-intro` as the repository name.  Make sure the `Public` option is selected.  Check the box to `Add a README file`.
+![](https://github.com/Code-the-Dream-School/intro/blob/main/SettingUpRepo.png)
+Scroll down and click the `Create Repository` button.
+https://github.com/Code-the-Dream-School/intro/blob/main/CreateRepo.png
 
-**Step 2:** Edit the README.md file by clicking the pencil icon
+- [ ] **Step 4:** Edit the README.md file by clicking the pencil icon
+![](https://github.com/Code-the-Dream-School/intro/blob/main/EditReadme.png)
 
-**Step 3:** Answer the following questions by typing up the question and the answer in your README.md file and then click the green `Commit changes...` button.  In the box that pops up after, leave all fields and selections as they are and click the green `Commit changes` button again.
-
-***
+- [ ] **Step 5:** Put your answers to the following questions in your README.md file.
 
 _SHORTCUT: You can copy and paste the below questions, and then type your answers on new lines in between the questions_
 
@@ -39,9 +40,17 @@ _SHORTCUT: You can copy and paste the below questions, and then type your answer
    What is a real-life example of a loop?
 
    What is something you do every day? Write an algorithm for it; it must have a minimum of 4 steps.
+![](https://github.com/Code-the-Dream-School/intro/blob/main/QuestionsInReadme.png)
 
-***
+- [ ] **Step 6:** When you've answered all the questions, click the green `Commit changes...` button.  
+![](https://github.com/Code-the-Dream-School/intro/blob/main/CommitFirst.png)
 
-**Step 4:** Copy and paste the URL to your README.md file in your [Assignment Submission Form]().
+- [ ] **Step 7:** In the box that pops up after, leave all fields and selections as they are and click the green `Commit changes` button again.
+![](https://github.com/Code-the-Dream-School/intro/blob/main/CommitSecond.png)
+
+- [ ] **Step 8:** Copy the URL for your README.md file.
+![](https://github.com/Code-the-Dream-School/intro/blob/main/CopyURL.png)
+
+- [ ] **Step 9:** Paste the URL for your assignment in your [Assignment Submission Form]().
 Your URL should look like this:
 `https://github.com/yourGitHubUsername/ctd-intro/blob/main/README.md`
