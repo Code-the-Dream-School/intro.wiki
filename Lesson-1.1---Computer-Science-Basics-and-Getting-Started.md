@@ -46,15 +46,19 @@ _SHORTCUT: You can copy and paste the below questions, and then type your answer
    What is a real-life example of a loop?
 
    What is something you do every day? Write an algorithm for it; it must have a minimum of 4 steps.
+
 ![](https://github.com/Code-the-Dream-School/intro/blob/main/QuestionsInReadme.png)
 
 - [ ] **Step 7:** When you've answered all the questions, click the green `Commit changes...` button.  
+
 ![](https://github.com/Code-the-Dream-School/intro/blob/main/CommitFirst.png)
 
 - [ ] **Step 8:** In the box that pops up after, leave all fields and selections as they are and click the green `Commit changes` button again.
+
 ![](https://github.com/Code-the-Dream-School/intro/blob/main/CommitSecond.png)
 
 - [ ] **Step 9:** Copy the URL for your README.md file.
+
 ![](https://github.com/Code-the-Dream-School/intro/blob/main/CopyURL.png)
 
 - [ ] **Step 10:** Paste the URL for your assignment in your [Assignment Submission Form]().
