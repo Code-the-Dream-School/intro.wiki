@@ -4,8 +4,22 @@
 
 - [ ] **Step 2: ON YOUR OWN COMPUTER** You can use a basic text editor like Notepad or TextEdit for this.  _If you're already familiar with and/or use an IDE, you can use that for this assignment._  Create a new file on your desktop (or in a folder where you're keeping class files) titled `index.js`.  
 
-- [ ] **Step 3:** Open the index.js file you just created and complete the following tasks:
+- [ ] **Step 3:** Open the index.js file you just created and complete the following tasks from Part 1 and Part 2:
 
-> - [ ] Task 1: Declare three variables to represent your First Name, Last Name and Home Country below (NOTE: remember to following naming guidelines you learned in the variable tutorial of the Odin Project lesson materials)
+> ### Part 1: Practice syntax
+- [ ] Task 1: Declare three variables to represent your First Name, Last Name and Home Country below (NOTE: remember to following naming guidelines you learned in the variable tutorial of the Odin Project lesson materials)
+
+- [ ] Task 2: Step 2: Assign those variable the appropriate string values
+
+- [ ] Task  3: Declare seven variables and assign them values for each of the seven primitive JavaScript data types
+
+- [ ] Task 4: Using console.log’s, and typeof’s in turn, log the value and data type of each of the seven primitive variables you created.
+Example: 
+```text
+let bigNumber = 10n
+console.log("The value of variable bigNumber is: ", bigNumber)
+console.log("The data type of bigNumber is: ", typeof bigNumber)
+```
+
 
 
