@@ -61,6 +61,6 @@ _SHORTCUT: You can copy and paste the below questions, and then type your answer
 
 ![](https://github.com/Code-the-Dream-School/intro/blob/main/CopyURL.png)
 
-- [ ] **Step 10:** Paste the URL for your assignment in your [Assignment Submission Form]().
+- [ ] **Step 10:** Paste the URL for your assignment in your [Assignment Submission Form](https://airtable.com/shrBpqHbS6wgInoF9).
 Your URL should look like this:
 `https://github.com/yourGitHubUsername/ctd-intro/blob/main/README.md`
