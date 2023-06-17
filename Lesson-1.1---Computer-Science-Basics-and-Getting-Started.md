@@ -18,9 +18,11 @@ Once you're signed in, click on the user image in the top right corner of the pa
 ![](https://github.com/Code-the-Dream-School/intro/blob/main/SettingUpRepo.png)
 
 - [ ] **Step 4:** Scroll down and click the `Create Repository` button.
+
 ![](https://github.com/Code-the-Dream-School/intro/blob/main/CreateRepo.png)
 
-- [ ] **Step 5:** Edit the README.md file by clicking the pencil icon
+- [ ] **Step 5:** You'll be taken to the repository's page.  Edit the README.md file by clicking the pencil icon.
+
 ![](https://github.com/Code-the-Dream-School/intro/blob/main/EditReadme.png)
 
 - [ ] **Step 6:** Put your answers to the following questions in your README.md file.
