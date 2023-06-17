@@ -16,9 +16,9 @@
 > - [ ] Task 4: Using console.log’s, and typeof’s in turn, log the value and data type of each of the seven primitive variables you created.
 > Example: 
 > ```text
-let bigNumber = 10n
-console.log("The value of variable bigNumber is: ", bigNumber)
-console.log("The data type of bigNumber is: ", typeof bigNumber)
+> let bigNumber = 10n
+> console.log("The value of variable bigNumber is: ", bigNumber)
+> console.log("The data type of bigNumber is: ", typeof bigNumber)
 > ```
 
 > *** Part 2: Manipulate variables, practice working with data
