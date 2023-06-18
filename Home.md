@@ -27,8 +27,8 @@ Each lesson is an individual assignment, but you will work out of the same repos
 | --- | --- |
 | 9 | Lesson 3.1 - HTML Basics |
 | 10 | Lesson 3.2 - JavaScript and the DOM |
-| 11 | Lesson 3.3 - DOM review week |
-| 12 | Lesson 3.4 - HTML Forms and DOM practice |
+| 11 | Lesson 3.3 - HTML Forms and DOM practice |
+| 12 | Lesson 3.4 - DOM review week |
 | 13 | Lesson 3.5 - CSS Basics |
 | 14 | Lesson 3.6 - CSS Layouts and Media Queries |
 
