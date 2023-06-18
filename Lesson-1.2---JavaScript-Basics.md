@@ -1,3 +1,7 @@
+# Overview
+
+You learned a lot of JavaScript Basics this week!  The best way to help those basics stick is to practice practice practice.  There is a lot of coding this week.  Do NOT copy and paste your code.  The best way to help those basics come naturally to you more quickly is to type them out.  It will feel repetitive, but the repetition will help you code faster in the long run.
+
 # Week 2 Coding Assignment
 
 - [ ] **Step 1:** Go to your repository page for this class.  You can do this by selecting `Your Repositories` from your user image [as you did last week](https://github.com/Code-the-Dream-School/intro/raw/main/YourRepos.png) then select the `ctd-intro` repository from the list.
