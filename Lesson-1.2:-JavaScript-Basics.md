@@ -4,7 +4,7 @@ You learned a lot of JavaScript Basics this week!  The best way to help those ba
 
 # Week 2 Coding Assignment
 
-- [ ] **Step 1:** Go to your repository page for this class.  You can do this by selecting `Your Repositories` from your user image [as you did last week](https://github.com/Code-the-Dream-School/intro/raw/main/YourRepos.png) then select the `ctd-intro` repository from the list.
+- [ ] **Step 1:** Go to your repository page for this class.  You can do this by selecting `Your Repositories` from your user image [as you did last week](https://github.com/Code-the-Dream-School/intro/raw/main/YourRepos.png) then select the `ctd-intro` repository from the list.  Then click `Add file` and make an index.js file.  Leave this file blank for now.
 
 - [ ] **Step 2: ON YOUR OWN COMPUTER** You can use a basic text editor like Notepad or TextEdit for this.  _If you're already familiar with and/or use an IDE, you can use that for this assignment._  Create a new file on your desktop (or in a folder where you're keeping class files) titled `index.js`.  
 
@@ -37,5 +37,5 @@ You learned a lot of JavaScript Basics this week!  The best way to help those ba
 > - [ ] Task 5: Make a _**conditional statement**_ that ...
 
 
-
+... Copy and paste your code from your local folder to the index.js file in your GitHub repository... 
 
